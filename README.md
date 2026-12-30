@@ -2,6 +2,8 @@
 
 REST API for user management built with Go, Gin, MongoDB Atlas, and JWT authentication.
 
+Built for the 7 Solutions back-end coding challenge. The second part of the challenge, a design for searching a million lottery tickets by pattern, is in [LOTTERY_DESIGN.md](LOTTERY_DESIGN.md).
+
 ## Tech Stack
 
 | Layer | Technology |

@@ -8,8 +8,8 @@
 ## 1. Clone & Install Dependencies
 
 ```bash
-git clone <repo-url>
-cd <repo-directory>
+git clone https://github.com/Totoland1101/7-solutions-backend-challenge.git
+cd 7-solutions-backend-challenge
 go mod download
 ```
 
