@@ -21,7 +21,7 @@ func Load() *Config {
 	}
 	return &Config{
 		ServerPort: getEnv("SERVER_PORT", "8080"),
-		MongoURI:   getEnv("MONGO_URI", "mongodb+srv://totototoland1101_db_user:TestPass123!@cluster0.ca7msvr.mongodb.net/?appName=Cluster0"),
+		MongoURI:   getEnv("MONGO_URI", "mongodb://localhost:27017"),
 		MongoDB:    getEnv("MONGO_DB", "user_management"),
 		JWTSecret:  getEnv("JWT_SECRET", "change-me-in-production"),
 		JWTExpiry:  time.Duration(hours) * time.Hour,
